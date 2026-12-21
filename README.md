@@ -1,5 +1,7 @@
 # Dolphin Teneffus
 
+![Uygulamadan beş ekran: dersler, test, oyun bahçesi, sudoku ve veli bölümü](tanitim.png)
+
 İlkokul ve ortaokul (1-8. sınıf) öğrencileri için ders tekrarı, test ve zekâ oyunları uygulaması. Android telefonlarda çalışır.
 
 ## İndir

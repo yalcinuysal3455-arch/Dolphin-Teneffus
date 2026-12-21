@@ -6,7 +6,7 @@
 
 ## İndir
 
-**[Dolphin Teneffus 1.02'yi indir](https://github.com/yalcinuysal3455-arch/Dolphin-Teneffus/releases/download/v1.02/Dolphin-Teneffus-1.02.apk)** (yaklaşık 34 MB)
+**[Dolphin Teneffus 1.03'ü indir](https://github.com/yalcinuysal3455-arch/Dolphin-Teneffus/releases/download/v1.03/Dolphin-Teneffus-1.03.apk)** (yaklaşık 34 MB)
 
 1. Bağlantıya telefondan dokun, dosya inince aç.
 2. Android "bilinmeyen kaynak" izni isterse, dosyayı açtığın uygulama için izin ver.
@@ -14,7 +14,7 @@
 
 ## Güncelleme
 
-Yeni sürüm çıkınca uygulama açılış ekranında haber verir. Elle bakmak için: **Ayarlar > Uygulama sürümü**. Profiller, yıldızlar ve biletler güncellemede silinmez.
+Yeni sürüm çıkınca uygulama açılışta sorar: **Güncelle**'ye dokun, sonra Android penceresinde onayla. Elle bakmak için: **Ayarlar > Uygulama sürümü**. Profiller, yıldızlar ve biletler güncellemede silinmez.
 
 ## Neler var?
 

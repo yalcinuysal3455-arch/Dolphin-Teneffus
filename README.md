@@ -6,7 +6,7 @@
 
 ## İndir
 
-**[Dolphin Teneffus 1.01'i indir](https://github.com/yalcinuysal3455-arch/Dolphin-Teneffus/releases/download/v1.01/Dolphin-Teneffus-1.01.apk)** (yaklaşık 34 MB)
+**[Dolphin Teneffus 1.02'yi indir](https://github.com/yalcinuysal3455-arch/Dolphin-Teneffus/releases/download/v1.02/Dolphin-Teneffus-1.02.apk)** (yaklaşık 34 MB)
 
 1. Bağlantıya telefondan dokun, dosya inince aç.
 2. Android "bilinmeyen kaynak" izni isterse, dosyayı açtığın uygulama için izin ver.
@@ -19,11 +19,13 @@ Yeni sürüm çıkınca uygulama açılış ekranında haber verir. Elle bakmak 
 ## Neler var?
 
 - Sınıfa göre dersler, konu testleri ve 20 soruluk deneme sınavları
+- 7 ve 8. sınıflar için LGS hazırlık: konu anlatımı, testler, 50 soruluk sözel ve 40 soruluk sayısal süreli sınav
 - İngilizce ve Almanca kelimeler, kısa hikâyeler
 - Haftalık ders programı ve akşam hatırlatması
-- Şifreli veli bölümü: öğrencinin eksikleri, takıldığı sorular, oyun bileti verme (**Ayarlar > Veli**)
-- Sudoku, sırayı hatırla, örüntü, kelime oyunları, satranç
+- Şifreli veli ve öğretmen bölümü: öğrencinin eksikleri, takıldığı sorular, LGS netleri, oyun bileti verme, profil silme (**Ayarlar > Veli**)
+- Yedek alma ve geri yükleme (**Ayarlar > Yedek**)
+- Araba yarışı, sudoku, sırayı hatırla, örüntü, kelime oyunları, satranç
 
 ## Gizlilik
 
-Öğrenci bilgileri yalnızca telefonda saklanır, hiçbir yere gönderilmez. İnternet yalnızca güncelleme için kullanılır.
+Öğrenci bilgileri yalnızca telefonda saklanır, hiçbir yere gönderilmez. Yedek dosyası yalnızca senin seçtiğin yere kaydedilir. İnternet yalnızca güncelleme için kullanılır.

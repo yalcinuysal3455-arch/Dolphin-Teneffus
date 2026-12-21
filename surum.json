@@ -1,7 +1,7 @@
 {
-    "surum":  "1.01",
-    "kod":  101,
-    "apk":  "https://github.com/yalcinuysal3455-arch/Dolphin-Teneffus/releases/download/v1.01/Dolphin-Teneffus-1.01.apk",
-    "sha256":  "82dccef450386047f30d98d5eeee0fc093d1fafc45f5dea36a7f4a0e731dd37a",
-    "notlar":  "İlk sürüm."
+    "surum":  "1.02",
+    "kod":  102,
+    "apk":  "https://github.com/yalcinuysal3455-arch/Dolphin-Teneffus/releases/download/v1.02/Dolphin-Teneffus-1.02.apk",
+    "sha256":  "8606b7c346ce01dbfee80ea2280920167cec41c62a4c53f1d6b10835d796b04c",
+    "notlar":  "7 ve 8. sınıflar için LGS hazırlık bölümü: konu anlatımı, testler, süreli uzun sınavlar. LGS sonuçları veli ekranında. Yeni oyun: Araba yarışı. Veli bölümünde anne-baba ya da öğretmen seçimi, isim ve öğrenci silme. Yedek alma ve geri yükleme eklendi."
 }

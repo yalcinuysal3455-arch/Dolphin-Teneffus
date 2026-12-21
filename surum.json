@@ -1,7 +1,7 @@
 {
-  "surum": "1.03",
-  "kod": 103,
-  "apk": "https://github.com/yalcinuysal3455-arch/Dolphin-Teneffus/releases/download/v1.03/Dolphin-Teneffus-1.03.apk",
-  "sha256": "83a6eeb4665d03e09670a34cb16aab6735695d4fb0f56261079f37db364414b3",
-  "notlar": "Yeni sürüm gelince uygulama açılışta haber verir, onaylarsan indirip kurulumu başlatır. Ayarlar bölümüne ayrı bir Güncelle düğmesi eklendi."
+  "surum": "1.04",
+  "kod": 104,
+  "apk": "https://github.com/yalcinuysal3455-arch/Dolphin-Teneffus/releases/download/v1.04/Dolphin-Teneffus-1.04.apk",
+  "sha256": "eaa6fbac2d946f67000a5ae82514b12d8a361f2ad85e3336748c39676dcb4449",
+  "notlar": "Sınav takvimi ve hatırlatmalar, Excel'e aktarılan ders programı ve başarı raporu, eksik konulardan soru hazırlama, uygulamaya karşı satranç, yeni konular ve yeni temalar eklendi."
 }

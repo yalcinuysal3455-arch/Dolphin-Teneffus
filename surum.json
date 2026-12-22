@@ -1,7 +1,7 @@
 {
-  "surum": "1.04",
-  "kod": 104,
-  "apk": "https://github.com/yalcinuysal3455-arch/Dolphin-Teneffus/releases/download/v1.04/Dolphin-Teneffus-1.04.apk",
-  "sha256": "eaa6fbac2d946f67000a5ae82514b12d8a361f2ad85e3336748c39676dcb4449",
-  "notlar": "Sınav takvimi ve hatırlatmalar, Excel'e aktarılan ders programı ve başarı raporu, eksik konulardan soru hazırlama, uygulamaya karşı satranç, yeni konular ve yeni temalar eklendi."
+  "surum": "1.05",
+  "kod": 105,
+  "apk": "https://github.com/yalcinuysal3455-arch/Dolphin-Teneffus/releases/download/v1.05/Dolphin-Teneffus-1.05.apk",
+  "sha256": "5977b25eaa0af9c76d9786bbd665bbc0f60c88693d222fc0aa5942102f265d98",
+  "notlar": "Kitap köşesi eklendi: sınıfına uygun haftalık kitap önerisi, günlük okuma hatırlatması, okuma istatistiği ve biten kitap için özet. Oyun biletleri artık yalnızca başarılı testlerde ve kitap özetinde veriliyor. Sınav takvimi, Excel raporları ve satranç da bu sürümde."
 }
